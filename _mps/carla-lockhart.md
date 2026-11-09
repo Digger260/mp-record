@@ -1,6 +1,6 @@
 ---
 name: "Carla Lockhart"
-party: "Democratic Unionist Party"
+party: "Independent"
 constituency: "Upper Bann"
 mp_since: "2019-12-12"
 parliament_id: 4857
